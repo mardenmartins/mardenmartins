@@ -32,16 +32,24 @@ Atualmente, direciono meus estudos e projetos para o desenvolvimento Web, trabal
 ### ⚙️ Tecnologias & ferramentas
 
 <p align="center">
-<img src="https://img.shields.io/badge/HTML5-17191F?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-17191F?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3"/> <img src="https://img.shields.io/badge/JavaScript-17191F?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/> <img src="https://img.shields.io/badge/TypeScript-17191F?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript"/> <img src="https://img.shields.io/badge/React-17191F?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/> <img src="https://img.shields.io/badge/Next.js-17191F?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js"/> <img src="https://img.shields.io/badge/Tailwind_CSS-17191F?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS"/> <img src="https://img.shields.io/badge/Java-17191F?style=for-the-badge&logo=openjdk&logoColor=FFFFFF" alt="Java"/> <img src="https://img.shields.io/badge/Python-17191F?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python"/> <img src="https://img.shields.io/badge/MySQL-17191F?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL"/> <img src="https://img.shields.io/badge/PostgreSQL-17191F?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/Supabase-17191F?style=for-the-badge&logo=supabase&logoColor=3FCF8E" alt="Supabase"/> <img src="https://img.shields.io/badge/Git-17191F?style=for-the-badge&logo=git&logoColor=F05032" alt="Git"/> <img src="https://img.shields.io/badge/GitHub-17191F?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/> <img src="https://img.shields.io/badge/VS_Code-17191F?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" alt="VS Code"/>
+  <img src="https://img.shields.io/badge/HTML5-17191F?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-17191F?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-17191F?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/TypeScript-17191F?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/React-17191F?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Next.js-17191F?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js"/>
+  <br/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-17191F?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/Java-17191F?style=flat-square&logo=openjdk&logoColor=FFFFFF" alt="Java"/>
+  <img src="https://img.shields.io/badge/Python-17191F?style=flat-square&logo=python&logoColor=3776AB" alt="Python"/>
+  <img src="https://img.shields.io/badge/MySQL-17191F?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-17191F?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"/>
+  <br/>
+  <img src="https://img.shields.io/badge/Supabase-17191F?style=flat-square&logo=supabase&logoColor=3FCF8E" alt="Supabase"/>
+  <img src="https://img.shields.io/badge/Git-17191F?style=flat-square&logo=git&logoColor=F05032" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-17191F?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/VS_Code-17191F?style=flat-square&logo=visualstudiocode&logoColor=007ACC" alt="VS Code"/>
 </p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/FRONTEND-17191F?style=flat-square&logo=react&logoColor=B7F36B"/>
-  <img src="https://img.shields.io/badge/TYPESCRIPT-17191F?style=flat-square&logo=typescript&logoColor=C5A3FF"/>
-  <img src="https://img.shields.io/badge/JAVA-17191F?style=flat-square&logo=openjdk&logoColor=B7F36B"/>
-  <img src="https://img.shields.io/badge/DATABASES-17191F?style=flat-square&logo=postgresql&logoColor=C5A3FF"/>
-</p>
-
 ---
 
 ### 🚀 Projetos em destaque
