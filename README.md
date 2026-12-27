@@ -70,7 +70,7 @@ Projeto próprio com identidade visual tecnológica e foco na criação de solu�
 
 <p align="center">
   <a href="https://galmon-solutions.vercel.app">
-    <img src="https://img.shields.io/badge/Visitar_website-GALMON_SOLUTIONS-B7F36B?style=for-the-badge&labelColor=17191F" alt="Visitar GALMON SOLUTIONS"/>
+    <img src="assets/badge-galmon.svg" alt="Visitar GALMON SOLUTIONS"/>
   </a>
 </p>
 
@@ -80,15 +80,15 @@ Projeto próprio com identidade visual tecnológica e foco na criação de solu�
 
 Acompanhe meus projetos, commits e contribuições diretamente no perfil e na aba de repositórios.
 
-<p align="center"><a href="https://github.com/mardenmartins?tab=repositories"><img src="https://img.shields.io/badge/Explorar_reposit%C3%B3rios-GitHub-B7F36B?style=for-the-badge&logo=github&logoColor=17191F&labelColor=17191F" alt="Explorar repositórios"/></a></p>
+<p align="center"><a href="https://github.com/mardenmartins?tab=repositories"><img src="assets/badge-repositories.svg" alt="Explorar repositórios"/></a></p>
 
 ---
 
 ### 🤝 Vamos nos conectar
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mardenmartins/"><img src="https://img.shields.io/badge/LinkedIn-Marden_Martins-C5A3FF?style=for-the-badge&logo=linkedin&logoColor=F1F2EC&labelColor=17191F" alt="LinkedIn"/></a>
-  <a href="https://github.com/mardenmartins"><img src="https://img.shields.io/badge/GitHub-mardenmartins-B7F36B?style=for-the-badge&logo=github&logoColor=17191F&labelColor=17191F" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/mardenmartins/"><img src="assets/badge-connect-linkedin.svg" alt="LinkedIn — Marden Martins"/></a>
+  <a href="https://github.com/mardenmartins"><img src="assets/badge-connect-github.svg" alt="GitHub — mardenmartins"/></a>
 </p>
 
 <p align="center">
