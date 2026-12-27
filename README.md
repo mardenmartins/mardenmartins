@@ -10,9 +10,7 @@
   <a href="https://github.com/mardenmartins?tab=repositories"><img src="https://img.shields.io/badge/PORTFÓLIO-projetos-C5A3FF?style=for-the-badge&labelColor=17191F" alt="Portfólio"/></a>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1300&color=B7F36B&center=true&vCenter=true&width=760&lines=Formado+em+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Desenvolvimento+Web+%7C+JavaScript+%7C+TypeScript;Construindo+solu%C3%A7%C3%B5es+com+tecnologia;Aprender+%E2%80%A2+Construir+%E2%80%A2+Evoluir" alt="Apresentação animada"/>
-</p>
+<p align="center"><strong>Desenvolvimento Web · JavaScript · TypeScript · Soluções digitais</strong><br/><sub>Aprender • Construir • Evoluir</sub></p>
 
 ---
 
@@ -34,7 +32,7 @@ Atualmente, direciono meus estudos e projetos para o desenvolvimento Web, trabal
 ### ⚙️ Tecnologias & ferramentas
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,java,python,mysql,postgres,supabase,git,github,vscode&theme=dark" width="96%" alt="Tecnologias e ferramentas"/>
+<img src="https://img.shields.io/badge/HTML5-17191F?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-17191F?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3"/> <img src="https://img.shields.io/badge/JavaScript-17191F?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/> <img src="https://img.shields.io/badge/TypeScript-17191F?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript"/> <img src="https://img.shields.io/badge/React-17191F?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/> <img src="https://img.shields.io/badge/Next.js-17191F?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js"/> <img src="https://img.shields.io/badge/Tailwind_CSS-17191F?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS"/> <img src="https://img.shields.io/badge/Java-17191F?style=for-the-badge&logo=openjdk&logoColor=FFFFFF" alt="Java"/> <img src="https://img.shields.io/badge/Python-17191F?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python"/> <img src="https://img.shields.io/badge/MySQL-17191F?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL"/> <img src="https://img.shields.io/badge/PostgreSQL-17191F?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/Supabase-17191F?style=for-the-badge&logo=supabase&logoColor=3FCF8E" alt="Supabase"/> <img src="https://img.shields.io/badge/Git-17191F?style=for-the-badge&logo=git&logoColor=F05032" alt="Git"/> <img src="https://img.shields.io/badge/GitHub-17191F?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/> <img src="https://img.shields.io/badge/VS_Code-17191F?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" alt="VS Code"/>
 </p>
 
 <p align="center">
@@ -65,11 +63,7 @@ Projeto acadêmico desenvolvido em equipe, com foco em rastreabilidade e consult
 - Integração com Supabase e PostgreSQL;
 - Organização de acessos por perfis e regras de segurança.
 
-<p align="center">
-  <a href="https://github.com/mardenmartins/projeto.s.a.r.a">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mardenmartins&repo=projeto.s.a.r.a&hide_border=true&title_color=B7F36B&text_color=E4E6EB&bg_color=17191F&icon_color=C5A3FF" alt="Projeto S.A.R.A."/>
-  </a>
-</p>
+<p align="center"><a href="https://github.com/mardenmartins/projeto.s.a.r.a">Acessar repositório do projeto S.A.R.A. →</a></p>
 
 #### ◈ GALMON SOLUTIONS
 
@@ -85,14 +79,9 @@ Projeto próprio com identidade visual tecnológica e foco na criação de solu�
 
 ### 📈 Atividade no GitHub
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mardenmartins&show_icons=true&hide_border=true&count_private=true&title_color=B7F36B&icon_color=C5A3FF&text_color=E4E6EB&bg_color=17191F" alt="Estatísticas do GitHub"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mardenmartins&layout=compact&hide_border=true&title_color=B7F36B&text_color=E4E6EB&bg_color=17191F" alt="Linguagens mais utilizadas"/>
-</p>
+Acompanhe meus projetos, commits e contribuições diretamente no perfil e na aba de repositórios.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=mardenmartins&hide_border=true&background=17191F&ring=B7F36B&fire=C5A3FF&currStreakLabel=B7F36B&sideLabels=E4E6EB&currStreakNum=C5A3FF&sideNums=E4E6EB&dates=858B96" alt="Sequência de contribuições"/>
-</p>
+<p align="center"><a href="https://github.com/mardenmartins?tab=repositories"><img src="https://img.shields.io/badge/Explorar_reposit%C3%B3rios-GitHub-B7F36B?style=for-the-badge&logo=github&logoColor=17191F&labelColor=17191F" alt="Explorar repositórios"/></a></p>
 
 ---
 
