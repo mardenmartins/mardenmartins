@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mardenmartins/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-C5A3FF?style=for-the-badge&logo=linkedin&logoColor=F1F2EC&labelColor=17191F" alt="LinkedIn"/></a>
-  <a href="https://github.com/mardenmartins"><img src="https://img.shields.io/badge/GitHub-mardenmartins-B7F36B?style=for-the-badge&labelColor=17191F&logo=github&logoColor=17191F" alt="GitHub"/></a>
-  <a href="https://github.com/mardenmartins?tab=repositories"><img src="https://img.shields.io/badge/PORTFÓLIO-projetos-C5A3FF?style=for-the-badge&labelColor=17191F" alt="Portfólio"/></a>
+  <a href="https://www.linkedin.com/in/mardenmartins/"><img src="assets/badge-linkedin.svg" alt="LinkedIn — Conectar"/></a>
+  <a href="https://github.com/mardenmartins"><img src="assets/badge-github.svg" alt="GitHub — mardenmartins"/></a>
+  <a href="https://github.com/mardenmartins?tab=repositories"><img src="assets/badge-portfolio.svg" alt="Portfólio — Projetos"/></a>
 </p>
 
 <p align="center"><strong>Desenvolvimento Web · JavaScript · TypeScript · Soluções digitais</strong><br/><sub>Aprender • Construir • Evoluir</sub></p>
