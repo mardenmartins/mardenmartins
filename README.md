@@ -36,10 +36,10 @@ Atualmente, direciono meus estudos e projetos para o desenvolvimento Web, trabal
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/FRONTEND-17191F?style=flat-square&logo=react&logoColor=B7F36B"/>
-  <img src="https://img.shields.io/badge/TYPESCRIPT-17191F?style=flat-square&logo=typescript&logoColor=C5A3FF"/>
-  <img src="https://img.shields.io/badge/JAVA-17191F?style=flat-square&logo=openjdk&logoColor=B7F36B"/>
-  <img src="https://img.shields.io/badge/DATABASES-17191F?style=flat-square&logo=postgresql&logoColor=C5A3FF"/>
+  <img src="assets/badge-frontend.svg" alt="Frontend — React"/>
+  <img src="assets/badge-typescript.svg" alt="TypeScript"/>
+  <img src="assets/badge-java.svg" alt="Java"/>
+  <img src="assets/badge-databases.svg" alt="Databases — PostgreSQL"/>
 </p>
 ---
 
